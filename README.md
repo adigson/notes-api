@@ -4,8 +4,8 @@ A RESTful Notes API built with Node.js, Express, and MongoDB. The API supports u
 
 ## Live Links
 
-- **GitHub Repository:** Add the repository URL here
-- **Render Deployment:** Add the live API URL here
+- **GitHub Repository:** https://github.com/adigson/notes-api
+- **Render Deployment:** [live API URL](https://notes-api-yg9c.onrender.com/health)
 
 ## Features
 
@@ -46,6 +46,8 @@ notes-api/
 |-- routes/
 |   |-- authRoutes.js
 |   `-- noteRoutes.js
+|-- screenshots/
+|   `-- .gitkeep
 |-- .env
 |-- .env.example
 |-- .gitignore
@@ -181,4 +183,16 @@ Example successful response:
 
 ## Screenshot
 
-Add a screenshot showing a successful request to the deployed `/health` endpoint.
+Save a Postman screenshot showing a successful request to the deployed health endpoint as:
+
+```text
+screenshots/render-health-check.png
+```
+
+The screenshot should show `GET https://notes-api-yg9c.onrender.com/health`, a `200 OK` response, and the JSON response body. Do not include passwords, tokens, or other credentials.
+
+After adding the image, display it here with:
+
+```markdown
+![Postman health check](screenshots/render-health-check.png)
+```
