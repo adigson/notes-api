@@ -191,7 +191,9 @@ screenshots/render-health-check.png
 
 The screenshot should show `GET https://notes-api-yg9c.onrender.com/health`, a `200 OK` response, and the JSON response body. Do not include passwords, tokens, or other credentials.
 
-After adding the image, display it here with:
+![Postman health check](screenshots/render-health-check.png)
+![Postman bearer token check](screenshots/render-protected-notes-request-with-bearer-token.png)
+![Postman without bearer token check](screenshots/render-protected-notes-request-without-bearer-token.png)
 
 ```markdown
 ![Postman health check](screenshots/render-health-check.png)
